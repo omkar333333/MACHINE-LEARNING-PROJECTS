@@ -32,7 +32,7 @@
 >   - 🩺 **Diabetes Diagnostic Prediction**: **96.4% Cross-Validation Accuracy** on 20,000+ records.
 >   - ✈️ **Flight Ticket Price Prediction**: **$R^2 = 0.76$** on 15,000+ airline flight entries.
 > - **Engineering Rigor**: Modular pipelines, cross-validation, reproducible Jupyter notebooks, and clean data preprocessing standards.
-> - **Direct Contact**: [GitHub Profile](https://github.com/omkar333333) • [Contact Email](mailto:your-email@example.com)
+> - **Direct Contact**: [GitHub Profile](https://github.com/omkar333333) • [Contact Email](mailto:omkarmote897@gmail.com)
 
 ---
 
