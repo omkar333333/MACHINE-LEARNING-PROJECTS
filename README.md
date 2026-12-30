@@ -67,6 +67,15 @@ Each project adheres to rigorous data science principles:
 | 1 | **🛍️ Customer Segmentation** | Clustering | Group mall shoppers into 5 distinct behavioral spending personas | K-Means with Elbow Method & Silhouette Analysis |
 | 2 | **🧬 Dimensionality Reduction** | Feature Compression & Manifold Learning | Compress high-dimensional datasets while preserving global & local variance | Principal Component Analysis (PCA) & t-SNE |
 
+### 🟡 Ensemble Learning
+
+| # | Method | Type | Core Idea | Notebook |
+|---|:---|:---|:---|:---|
+| 1 | **🗳️ Voting Classifier** | Parallel Blend | Hard & soft voting across 3 diverse base models | [`ENSEMBLE-LEARNING/01-Voting-Classifier/`](ENSEMBLE-LEARNING/01-Voting-Classifier/voting_classifier.ipynb) |
+| 2 | **🌲 Bagging & Random Forest** | Parallel Bagging | Bootstrap sampling + random features + OOB accuracy | [`ENSEMBLE-LEARNING/02-Bagging-Random-Forest/`](ENSEMBLE-LEARNING/02-Bagging-Random-Forest/bagging_random_forest.ipynb) |
+| 3 | **⚡ AdaBoost** | Sequential Boosting | Re-weights hard examples each round with α voting | [`ENSEMBLE-LEARNING/03-Boosting-AdaBoost/`](ENSEMBLE-LEARNING/03-Boosting-AdaBoost/adaboost_from_scratch.ipynb) |
+| 4 | **🧱 Stacking Ensemble** | Meta-Learning | Level-1 logistic regression blends noisy Level-0 models | [`ENSEMBLE-LEARNING/04-Stacking-Ensemble/`](ENSEMBLE-LEARNING/04-Stacking-Ensemble/stacking_from_scratch.ipynb) |
+
 ---
 
 ## 📈 Visual Insights & Evaluations
@@ -155,6 +164,17 @@ MACHINE-LEARNING-PROJECTS/
 │       ├── pca.ipynb
 │       ├── t-sne.ipynb
 │       └── readme.md
+│
+├── ENSEMBLE-LEARNING/
+│   ├── README.md
+│   ├── 01-Voting-Classifier/
+│   │   └── voting_classifier.ipynb
+│   ├── 02-Bagging-Random-Forest/
+│   │   └── bagging_random_forest.ipynb
+│   ├── 03-Boosting-AdaBoost/
+│   │   └── adaboost_from_scratch.ipynb
+│   └── 04-Stacking-Ensemble/
+│       └── stacking_from_scratch.ipynb
 │
 ├── assets/
 │   ├── customer_clusters.png
